@@ -1,0 +1,5 @@
+metodo,pendiente_empirica,ic_95_inferior,ic_95_superior,pendiente_teorica,r_cuadrado,p_valor
+Memorización (k = n/2 -> O(n^2)),2.0,2.0,2.0,2.0,1.0,1.9206748078018268e-50
+PD por filas (k = n/2 -> O(n^2)),1.9962,1.9945,1.9979,2.0,0.999999,7.533301000809837e-17
+Fórmula multiplicativa (O(k)),1.0013,0.9994,1.0032,1.0,0.999989,3.4458269167443455e-36
+Teorema de Lucas vs log_p(n),0.8934,0.8563,0.9305,1.0,0.993896,3.7959671010086683e-19
